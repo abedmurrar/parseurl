@@ -1,3 +1,19 @@
+1.3.4-fork.0 / unreleased
+=========================
+
+  * Fork of parseurl 1.3.3 at abedmurrar/parseurl, with the same behaviour
+    (pillarjs/parseurl, by Jonathan Ong, Douglas Christopher Wilson and contributors, MIT License)
+  * Strict TypeScript in `src/`, compiled to CommonJS, with hand-written `index.d.ts`
+    in the shape of `@types/parseurl`
+  * `import` sees the same names as in 1.3.3 (`default`, `module.exports` and
+    `original`, no `__esModule`)
+  * Requires Node.js 22 or newer: the fallbacks for a Node.js without `url.Url`
+    are gone
+  * No `var`: `const` and `let` (Biome's `noVar` rule)
+  * Tests on `node:test`, plus a differential test against parseurl 1.3.3 on
+    random scripts of calls, URL changes and cache changes on logged requests
+  * CI: Node.js 22, 24 and 26 on Linux and Windows, 100% coverage, benchmark
+
 1.3.3 / 2019-04-15
 ==================
 
